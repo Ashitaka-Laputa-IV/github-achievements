@@ -4,29 +4,29 @@
 
 # Arctic Code Vault Contributor
 
-*Contributed code to repositories in the 2020 GitHub Archive Program.*
+*为 2020 年 GitHub 归档计划中的仓库贡献过代码。*
 
 </div>
 
 | | |
 |---|---|
-| **Status** | 🧊 Retired, can't be earned anymore |
-| **Tiers** | Single tier |
-| **Snapshot date** | 2 February 2020 |
-| **Archived** | July 2020, Arctic World Archive, Svalbard, Norway |
+| **状态** | 🧊 已绝版，无法再获得 |
+| **等级** | 单等级 |
+| **快照日期** | 2020 年 2 月 2 日 |
+| **归档地点** | 2020 年 7 月，挪威斯瓦尔巴群岛，北极世界档案馆 |
 
-## What it was
+## 它是什么
 
-On 2 February 2020, GitHub took a snapshot of every **active public repository** (roughly, repos with at least one commit in the year before the snapshot, plus repos with enough stars). The data was written to archival film reels designed to last 1,000 years and stored in a decommissioned coal mine deep in the Arctic permafrost.
+2020 年 2 月 2 日，GitHub 对所有**活跃的公开仓库**做了一次快照（大致是快照前一年内至少有一次提交的仓库，加上星标足够多的仓库）。数据被写入设计寿命 1,000 年的档案胶片，存放在北极永久冻土深处一座废弃煤矿里。
 
-Anyone who had authored commits in those repositories received the badge.
+在这些仓库中提交过代码的人，都获得了这枚徽章。
 
-## Can I still get it?
+## 还能获得吗？
 
-No. The snapshot was a one-time event. GitHub says future archives will be part of the ongoing GitHub Archive Program, but no new badge has been tied to them.
+不能。那次快照是一次性事件。GitHub 表示未来的归档会纳入持续的 GitHub Archive Program，但没有再绑定新的徽章。
 
 <div align="center">
 
-[← Back to all achievements](../README.md)
+[← 返回全部成就](../README.md)
 
 </div>

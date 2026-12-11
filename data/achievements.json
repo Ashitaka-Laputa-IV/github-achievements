@@ -4,28 +4,28 @@
   "tiers": [
     {
       "id": "default",
-      "label": "Default",
+      "label": "默认",
       "suffix": "",
       "color": "#8b949e",
       "dark": "#30363d"
     },
     {
       "id": "bronze",
-      "label": "Bronze",
+      "label": "铜",
       "suffix": "x2",
       "color": "#f9bfa7",
       "dark": "#a0522d"
     },
     {
       "id": "silver",
-      "label": "Silver",
+      "label": "银",
       "suffix": "x3",
       "color": "#e1e4e8",
       "dark": "#6a737d"
     },
     {
       "id": "gold",
-      "label": "Gold",
+      "label": "金",
       "suffix": "x4",
       "color": "#fedf68",
       "dark": "#b08800"

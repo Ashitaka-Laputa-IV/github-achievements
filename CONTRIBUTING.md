@@ -1,27 +1,27 @@
-# Contributing
+# 参与贡献
 
-Thanks for helping keep this guide accurate! 🙌
+感谢你帮助这份指南保持准确！🙌
 
-## Reporting a change
+## 报告变化
 
-Open an issue that includes:
-- The achievement or highlight name
-- What changed (new badge, new threshold, different trigger)
-- **Evidence**: a profile link, a screenshot, or a GitHub changelog/docs link
+请开一个 issue，包含：
+- 成就或高亮标识的名称
+- 变化内容（新徽章、新阈值、触发条件不同）
+- **证据**：主页链接、截图，或 GitHub changelog / 文档链接
 
-## Editing the guide
+## 编辑指南
 
-1. Fork the repo and create a branch.
-2. Update thresholds or names in [`data/achievements.json`](data/achievements.json).
-3. Regenerate the banner and check every badge URL still resolves:
+1. Fork 仓库并新建分支。
+2. 在 [`data/achievements.json`](data/achievements.json) 中更新阈值或名称。
+3. 重新生成素材，并确认所有徽章 URL 仍然可用：
    ```bash
    python scripts/generate_badges.py
    ```
-4. Update the matching page in [`achievements/`](achievements) and the tables in [`README.md`](README.md).
-5. Open a pull request. Co-authoring with a friend gets you a little closer to Pair Extraordinaire 😉
+4. 更新 [`achievements/`](achievements) 中对应的页面以及 [`README.md`](README.md) 中的表格。
+5. 提交拉取请求。
 
-## Style
+## 风格
 
-- Keep steps short and practical.
-- Mark anything unverified as **unconfirmed**.
-- Link GitHub's official badge images from `github.githubassets.com`. Don't commit copies of them to the repo.
+- 步骤保持简短、实用。
+- 任何未经确认的内容都要标注为**未确认**。
+- 链接 GitHub 官方徽章图片时使用 `github.githubassets.com`，不要把图片副本提交到仓库。

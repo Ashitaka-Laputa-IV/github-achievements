@@ -46,7 +46,7 @@ def hero():
         f'<animateTransform attributeName="transform" type="translate" values="{x} {y};{x} {y - 10};{x} {y}" dur="2s" begin="{i * 0.3}s" repeatCount="indefinite"/></g>'
         for i, (x, y) in enumerate([(120, 90), (1080, 80), (190, 200), (1010, 190), (70, 300), (1130, 300)])
     )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="Level up your GitHub: collect every achievement">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="提升你的 GitHub：收集每一枚成就徽章">
 <defs>
 <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset=".6" stop-color="#2a1250"/><stop offset="1" stop-color="#5a1e5c"/></linearGradient>
 <linearGradient id="sun" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd33d"/><stop offset="1" stop-color="#f778ba"/></linearGradient>
@@ -63,16 +63,16 @@ def hero():
 <rect x="0" y="250" width="1200" height="170" fill="#140a2a"/>
 {grid_v}{grid_h}
 {coins}
-<text x="600" y="62" text-anchor="middle" font-family="{MONO}" font-size="18" font-weight="700" letter-spacing="8" fill="#ffd33d">★ PLAYER 1 ★</text>
-<text x="600" y="138" text-anchor="middle" font-family="{SANS}" font-size="74" font-weight="900" fill="url(#title)" filter="url(#glow)">LEVEL UP YOUR</text>
-<text x="600" y="214" text-anchor="middle" font-family="{SANS}" font-size="82" font-weight="900" fill="#ffffff" filter="url(#glow)" letter-spacing="4">GITHUB</text>
+<text x="600" y="62" text-anchor="middle" font-family="{MONO}" font-size="18" font-weight="700" letter-spacing="8" fill="#ffd33d">★ 玩家 1 ★</text>
+<text x="600" y="138" text-anchor="middle" font-family="{SANS}" font-size="74" font-weight="900" fill="url(#title)" filter="url(#glow)">提升你的</text>
+<text x="600" y="214" text-anchor="middle" font-family="{SANS}" font-size="82" font-weight="900" fill="#ffffff" filter="url(#glow)" letter-spacing="4">GitHub</text>
 <g transform="translate(350 300)">
 <text x="0" y="-12" font-family="{MONO}" font-size="15" font-weight="700" fill="#a5f3a0">XP</text>
-<text x="500" y="-12" text-anchor="end" font-family="{MONO}" font-size="15" font-weight="700" fill="#a5f3a0">NEXT BADGE ▸</text>
+<text x="500" y="-12" text-anchor="end" font-family="{MONO}" font-size="15" font-weight="700" fill="#a5f3a0">下一枚徽章 ▸</text>
 <rect width="500" height="24" rx="12" fill="#0d1117" stroke="#3fb950" stroke-width="3"/>
 <rect x="4" y="4" width="0" height="16" rx="8" fill="url(#xp)"><animate attributeName="width" values="0;492;492;0" keyTimes="0;.7;.9;1" dur="5s" repeatCount="indefinite"/></rect>
 </g>
-<text x="600" y="380" text-anchor="middle" font-family="{MONO}" font-size="22" font-weight="700" letter-spacing="6" fill="#ffffff">PRESS ★ TO START<animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></text>
+<text x="600" y="380" text-anchor="middle" font-family="{MONO}" font-size="22" font-weight="700" letter-spacing="6" fill="#ffffff">按 ★ 开始<animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite"/></text>
 </svg>
 """
 
@@ -80,11 +80,11 @@ def hero():
 def quest_map():
     """Five-level journey from first commit to legend, with a runner moving along the road."""
     stops = [
-        (110, "LV 1", "ROOKIE", "Quickdraw · YOLO", "#3fb950"),
-        (355, "LV 2", "CONTRIBUTOR", "Pull Shark · Pair", "#58a6ff"),
-        (600, "LV 3", "MENTOR", "Galaxy Brain", "#d2a8ff"),
-        (845, "LV 4", "PATRON", "Public Sponsor", "#f778ba"),
-        (1090, "LV 5", "LEGEND", "Starstruck · Gold tiers", "#ffd33d"),
+        (110, "1 级", "新手", "Quickdraw · YOLO", "#3fb950"),
+        (355, "2 级", "贡献者", "Pull Shark · 结对", "#58a6ff"),
+        (600, "3 级", "导师", "Galaxy Brain", "#d2a8ff"),
+        (845, "4 级", "赞助者", "Public Sponsor", "#f778ba"),
+        (1090, "5 级", "传奇", "Starstruck · 金色等级", "#ffd33d"),
     ]
     road = "M110 110 C230 40 235 180 355 110 S480 40 600 110 S725 180 845 110 S970 40 1090 110"
     nodes = "".join(
@@ -97,7 +97,7 @@ def quest_map():
         f'<text y="138" text-anchor="middle" font-family="{SANS}" font-size="16" font-weight="600" fill="#8b949e">{sub}</text></g>'
         for i, (x, lv, name, sub, c) in enumerate(stops)
     )
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="Quest map: Rookie, Contributor, Mentor, Patron, Legend">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" role="img" aria-label="任务地图：新手、贡献者、导师、赞助者、传奇">
 <defs><linearGradient id="road" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3fb950"/><stop offset=".25" stop-color="#58a6ff"/><stop offset=".5" stop-color="#d2a8ff"/><stop offset=".75" stop-color="#f778ba"/><stop offset="1" stop-color="#ffd33d"/></linearGradient></defs>
 <path d="{road}" fill="none" stroke="url(#road)" stroke-width="10" stroke-linecap="round" opacity=".35"/>
 <path d="{road}" fill="none" stroke="url(#road)" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 14"><animate attributeName="stroke-dashoffset" values="32;0" dur="1s" repeatCount="indefinite"/></path>
@@ -126,7 +126,7 @@ def tier_legend():
         cells.append(
             f'<g transform="translate({x} 20)"><rect width="180" height="64" rx="32" fill="{t["color"]}" stroke="{t["dark"]}" stroke-width="3"/>'
             f'<text x="90" y="30" text-anchor="middle" font-family="{SANS}" font-size="18" font-weight="800" fill="#24292f">{t["label"]}</text>'
-            f'<text x="90" y="50" text-anchor="middle" font-family="{SANS}" font-size="13" font-weight="600" fill="#24292f">{t["suffix"] or "base badge"}</text></g>'
+            f'<text x="90" y="50" text-anchor="middle" font-family="{SANS}" font-size="13" font-weight="600" fill="#24292f">{t["suffix"] or "基础徽章"}</text></g>'
         )
     return f'<svg xmlns="http://www.w3.org/2000/svg" width="820" height="104" viewBox="0 0 820 104" role="img" aria-label="Tier legend">{"".join(cells)}</svg>\n'
 

@@ -4,40 +4,24 @@
 
 # Quickdraw
 
-*Closed an issue or pull request within 5 minutes of opening it.*
+*在创建 issue 或拉取请求后的 5 分钟内将其关闭。*
 
 </div>
 
 | | |
 |---|---|
-| **Status** | ✅ Active |
-| **Tiers** | Single tier |
-| **What counts** | An issue or PR closed **≤ 5 minutes** after it was opened |
-| **Effort** | ⭐ About a minute |
+| **状态** | ✅ 已上线 |
+| **等级** | 单等级 |
+| **计入条件** | 在创建后 **≤ 5 分钟**内关闭的 issue 或 PR |
+| **难度** | ⭐ 约一分钟 |
 
-## How to earn it
+## 如何获得
 
-### In the browser
+徽章只看结果：你在创建 issue 或 PR 后的 **5 分钟内**关闭了它。
 
-1. Open any repository you own → **Issues** → **New issue**.
-2. Give it a title and click **Submit new issue**.
-3. Click **Close issue** right away.
+实际工作中最常见的场景，是发现重复、写错、误报之后立刻关闭——这种自然的操作就会解锁它，不需要专门制造内容。
 
-### With the GitHub CLI
+## 说明
 
-```bash
-gh issue create --title "Quickdraw" --body "test" --repo <you>/<repo>
-gh issue close <number> --repo <you>/<repo>
-```
-
-## Good to know
-
-- Pull requests count too. Opening a PR and closing it without merging within 5 minutes works.
-- Closing a duplicate or mistaken issue right after you file it also counts, which is how most people get this badge without trying.
-- Closing as "not planned" or "completed" both count.
-
-<div align="center">
-
-[← Back to all achievements](../README.md)
-
-</div>
+- 拉取请求也算。创建 PR 后不合并、5 分钟内关闭，同样计入。
+- 关闭为“not planned”或“completed”都算。

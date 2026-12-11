@@ -4,40 +4,24 @@
 
 # YOLO
 
-*Merged a pull request without a code review.*
+*在没有代码审查的情况下合并了一个拉取请求。*
 
 </div>
 
 | | |
 |---|---|
-| **Status** | ✅ Active |
-| **Tiers** | Single tier |
-| **What counts** | Merging a PR that had **no approving review** |
-| **Effort** | ⭐ A few minutes |
+| **状态** | ✅ 已上线 |
+| **等级** | 单等级 |
+| **计入条件** | 合并没有**批准审查**的 PR |
+| **难度** | ⭐ 几分钟 |
 
-## How to earn it
+## 如何获得
 
-The most reliable way, based on community testing:
+当你在没有批准审查的情况下合并一个拉取请求时，徽章就会解锁。
 
-1. In a repository you own, add a collaborator (Settings → Collaborators), or use a repo where you already have one.
-2. Create a branch, make a change and open a pull request.
-3. In the PR sidebar, **request a review** from that collaborator.
-4. **Merge the PR before they review it.**
+在个人仓库里直接合并自己的 PR，是最常见、也最自然的获得方式。如果仓库有协作者，不加审查直接合并同样计入。
 
-```bash
-gh pr create --fill --reviewer <collaborator>
-gh pr merge --merge --delete-branch
-```
+## 说明
 
-On solo repos, many people also get the badge just by merging their own PR with no reviewer at all, so try that first.
-
-## Good to know
-
-- Branch protection rules that require reviews will stop you from merging. Do this on an unprotected branch, or as an admin who can bypass the rules.
-- The collaborator doesn't need to do anything. They only need to be requestable.
-
-<div align="center">
-
-[← Back to all achievements](../README.md)
-
-</div>
+- 要求审查的分支保护规则会阻止你合并。
+- 这个徽章奖励的其实是“代码在没人检查的情况下合入”这件事。真实项目里请尊重团队的评审流程，不要为了徽章绕过它。

@@ -4,34 +4,28 @@
 
 # Public Sponsor
 
-*Sponsored an open source contributor through GitHub Sponsors.*
+*通过 GitHub Sponsors 赞助了一位开源贡献者。*
 
 </div>
 
 | | |
 |---|---|
-| **Status** | ✅ Active |
-| **Tiers** | Single tier |
-| **What counts** | A **public** sponsorship of a user or organization on GitHub Sponsors |
-| **Effort** | ⭐⭐ Costs money (from $1) |
+| **状态** | ✅ 已上线 |
+| **等级** | 单等级 |
+| **计入条件** | 在 GitHub Sponsors 上对个人或组织的**公开**赞助 |
+| **难度** | ⭐⭐ 需要花钱（最低 $1） |
 
-## How to earn it
+## 如何获得
 
-1. Find someone to support:
-   - A **💖 Sponsor** button on a repo you use
-   - [github.com/sponsors/explore](https://github.com/sponsors/explore), which lists maintainers of your own dependencies
-2. Open their sponsor page and pick a tier. Many maintainers offer a **$1/month** tier or a custom one-time amount.
-3. Under **Who can see your sponsorship?** choose **Public**. Private sponsorships don't unlock the badge.
-4. Complete checkout.
+1. 找到值得支持的人：
+   - 你常用仓库上的 **💖 Sponsor** 按钮
+   - [github.com/sponsors/explore](https://github.com/sponsors/explore)，可以看到你依赖的项目的维护者
+2. 进入对方的主页，选择一个档位。很多维护者提供 **$1/月**档位，或自定义一次性金额。
+3. 在 **Who can see your sponsorship?** 中选择 **Public**。私密赞助不会解锁徽章。
+4. 完成支付。
 
-## Good to know
+## 说明
 
-- One-time sponsorships count as well as monthly ones.
-- You keep the badge if you cancel the sponsorship later.
-- Sponsoring through an organization account gives the badge to the org, not to you.
-
-<div align="center">
-
-[← Back to all achievements](../README.md)
-
-</div>
+- 一次性赞助和每月赞助都计入。
+- 之后取消赞助，徽章仍然保留。
+- 通过组织账号赞助，徽章归组织，不归你个人。
